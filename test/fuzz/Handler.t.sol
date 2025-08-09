@@ -9,7 +9,6 @@ import {Engine} from "../../src/Engine.sol";
 import {HelperConfig} from "../../script/HelperConfig.s.sol";
 import {ERC20Mock} from "../mocks/ERC20Mock.sol";
 
-
 contract Handler is Test {
     DSC sct;
     Engine engine;

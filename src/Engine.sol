@@ -8,8 +8,7 @@ import {AggregatorV3Interface} from "@chainlink/contracts/src/v0.8/interfaces/Ag
 import {lib} from "./lib.sol";
 
 contract Engine is ReentrancyGuard {
-
-    using lib for AggregatorV3Interface; 
+    using lib for AggregatorV3Interface;
 
     error Amount_ShouldBeGreaterThanZero();
     error Tokens_pricessfeeds_dont_match();
@@ -19,7 +18,6 @@ contract Engine is ReentrancyGuard {
     error Mint_Failed();
     error Health_Factor_Fine();
     error Price_is_Stale();
-
 
     DSC private immutable i_sct;
     mapping(address token => address pricefeed) private s_priceFeed;
